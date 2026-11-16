@@ -1,19 +1,19 @@
 # Contributing to CoCreate-webpack
 
-This project is work of [many contributors](https://github.com/CoCreateJS/Webpack/graphs/contributors).
-You're encouraged to submit [pull requests](https://github.com/CoCreateJS/Webpack/pulls),
-[propose features and discuss issues](https://github.com/CoCreateJS/Webpack/issues).
+This project is work of [many contributors](https://github.com/CoCreateJS/webpack/graphs/contributors).
+You're encouraged to submit [pull requests](https://github.com/CoCreateJS/webpack/pulls),
+[propose features and discuss issues](https://github.com/CoCreateJS/webpack/issues).
 
 In the examples below, substitute your Github username for `contributor` in URLs.
 
 ## Fork the Project
 
-Fork the [project on Github](https://github.com/CoCreateJS/Webpack) and check out your copy.
+Fork the [project on Github](https://github.com/CoCreateJS/webpack) and check out your copy.
 
 ```
-git clone https://github.com/contributor/Webpack.git
-cd Webpack
-git remote add upstream https://github.com/CoCreateJS/Webpack.git
+git clone https://github.com/contributor/webpack.git
+cd webpack
+git remote add upstream https://github.com/CoCreateJS/webpack.git
 ```
 
 ## Create a Topic Branch
@@ -70,7 +70,7 @@ git push origin my-feature-branch
 
 ## Make a Pull Request
 
-Go to [https://github.com/CoCreateJS/Webpack](https://github.com/CoCreateJS/Webpack) and select your feature branch.
+Go to [https://github.com/CoCreateJS/webpack](https://github.com/CoCreateJS/webpack) and select your feature branch.
 Click the 'Pull Request' button and fill out the form. Pull requests are usually reviewed within a few days.
 
 ## Rebase

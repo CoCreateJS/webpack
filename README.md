@@ -57,13 +57,13 @@ $ yarn install @cocreate/webpack
 
 # Announcements
 
-All updates to this library are documented in our [CHANGELOG](https://github.com/CoCreateJS/Webpack/blob/master/CHANGELOG.md) and [releases](https://github.com/CoCreateJS/Webpack/releases). You may also subscribe to email for releases and breaking changes.
+All updates to this library are documented in our [CHANGELOG](https://github.com/CoCreateJS/webpack/blob/master/CHANGELOG.md) and [releases](https://github.com/CoCreateJS/webpack/releases). You may also subscribe to email for releases and breaking changes.
 
 <a name="roadmap"></a>
 
 # Roadmap
 
-If you are interested in the future direction of this project, please take a look at our open [issues](https://github.com/CoCreateJS/Webpack/issues) and [pull requests](https://github.com/CoCreateJS/Webpack/pulls). We would love to hear your feedback.
+If you are interested in the future direction of this project, please take a look at our open [issues](https://github.com/CoCreateJS/webpack/issues) and [pull requests](https://github.com/CoCreateJS/webpack/pulls). We would love to hear your feedback.
 
 <a name="about"></a>
 
@@ -79,9 +79,9 @@ CoCreate-webpack is maintained and funded by CoCreate. The names and logos for C
 
 # How to Contribute
 
-We encourage contribution to our libraries (you might even score some nifty swag), please see our [CONTRIBUTING](https://github.com/CoCreateJS/Webpack/blob/master/CONTRIBUTING.md) guide for details.
+We encourage contribution to our libraries (you might even score some nifty swag), please see our [CONTRIBUTING](https://github.com/CoCreateJS/webpack/blob/master/CONTRIBUTING.md) guide for details.
 
-We want this library to be community-driven, and CoCreate led. We need your help to realize this goal. To help make sure we are building the right things in the right order, we ask that you create [issues](https://github.com/CoCreateJS/Webpack/issues) and [pull requests](https://github.com/CoCreateJS/Webpack/pulls) or merely upvote or comment on existing issues or pull requests.
+We want this library to be community-driven, and CoCreate led. We need your help to realize this goal. To help make sure we are building the right things in the right order, we ask that you create [issues](https://github.com/CoCreateJS/webpack/issues) and [pull requests](https://github.com/CoCreateJS/webpack/pulls) or merely upvote or comment on existing issues or pull requests.
 
 We appreciate your continued support, thank you!
 
@@ -89,4 +89,4 @@ We appreciate your continued support, thank you!
 
 # License
 
-[The MIT License (MIT)](https://github.com/CoCreateJS/Webpack/blob/master/LICENSE)
+[The MIT License (MIT)](https://github.com/CoCreateJS/webpack/blob/master/LICENSE)

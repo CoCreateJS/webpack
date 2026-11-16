@@ -27,12 +27,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/CoCreateJS/Webpack.git"
+    "url": "git+https://github.com/CoCreateJS/webpack.git"
   },
   "author": "CoCreate LLC",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/CoCreateJS/Webpack/issues"
+    "url": "https://github.com/CoCreateJS/webpack/issues"
   },
   "homepage": "https://CoCreateJS.com/docs/webpack",
   "funding": {
