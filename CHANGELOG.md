@@ -1,3 +1,13 @@
+# [3.0.0](https://github.com/CoCreateJS/webpack/compare/v2.0.2...v3.0.0) (2026-12-04)
+
+
+* feat!: use camelCase identity fields ([e709563](https://github.com/CoCreateJS/webpack/commit/e709563a630a966f1cb0b253cd8d2c9790cee388))
+
+
+### BREAKING CHANGES
+
+* Replace organization_id and user_id contracts with organizationId and userId.
+
 ## [2.0.2](https://github.com/CoCreateJS/Webpack/compare/v2.0.1...v2.0.2) (2026-11-07)
 
 
