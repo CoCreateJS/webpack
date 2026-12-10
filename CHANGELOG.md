@@ -1,3 +1,10 @@
+## [3.0.2](https://github.com/CoCreateJS/webpack/compare/v3.0.1...v3.0.2) (2026-12-10)
+
+
+### Bug Fixes
+
+* update CoCreate dependency ranges ([4a7b819](https://github.com/CoCreateJS/webpack/commit/4a7b819bd43e0b472a3fc273a7a11b0233f97be0))
+
 ## [3.0.1](https://github.com/CoCreateJS/webpack/compare/v3.0.0...v3.0.1) (2026-12-10)
 
 
